@@ -1,0 +1,110 @@
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    transition: background-color 0.5s ease;
+    color: rgb(184, 173, 173);
+    text-align: center;
+    padding: 50px 20px;
+  }
+  .container {
+    max-width: 400px;
+    margin: 0 auto;
+    border: 2px solid rgb(184, 173, 173);
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  input, button {
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 6px;
+    border: 2px solid rgb(184, 173, 173);
+    margin: 10px;
+  }
+  input {
+    width: 60%;
+  }
+  button {
+    background-color: rgb(184, 173, 173);
+    color: white;
+    cursor: pointer;
+  }
+  button:hover {
+    background-color: #5ec6e0;
+  }
+  #weatherResult {
+    margin-top: 30px;
+    font-size: 24px;
+    font-weight: bold;
+  }
+  
+  .weather-info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .temperature {
+    font-size: 24px;
+  }
+  
+  .wind-speed {
+    font-size: 18px;
+    color: #b8adad;
+  }
+  #errorResult {
+    margin-top: 20px;
+    color: #ffdddd;
+  }
+
+  #forecastResult {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 20px;
+    padding: 0 20px;
+    flex-wrap: wrap;
+  }
+  
+  .forecast-day {
+    background-color: rgba(184, 173, 173, 0.2);
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    flex: 1;
+    min-width: 100px;
+    border: 1px solid rgb(184, 173, 173);
+  }
+  
+  .day-name {
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+  
+  .weather-icon {
+    font-size: 24px;
+    margin: 10px 0;
+  }
+  
+  .forecast-temp {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+  }
+  
+  .max-temp {
+    color: #ff6b6b;
+    font-weight: bold;
+  }
+  
+  .min-temp {
+    color: #4a90e2;
+  }
+  
+  .rain-prob {
+    margin-top: 8px;
+    color: #4a90e2;
+    font-size: 14px;
+  }
